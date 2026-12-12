@@ -1,0 +1,19 @@
+cd E:\Projects\vehicle_vision
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+.\.vehicle_vision_venv\Scripts\Activate.ps1
+git --version
+
+git init
+git status
+git add .
+git commit -m "comment"
+git diff --cached
+git log --oneline
+git show HEAD
+git restore filename.py
+git restore --staged file.py
+
+git check-ignore -v .vehicle_vision_venv/Scripts/python.exe
+git remote add origin https://github.com/vishaag123/vehicle_vision.git
+git remote -v
+git push -u origin main
