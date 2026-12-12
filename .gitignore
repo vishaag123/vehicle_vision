@@ -1,0 +1,35 @@
+
+# Virtual environment
+.vehicle_vision_venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Secrets
+.env
+.env.*
+
+# Datasets
+data/
+datasets/
+
+# Model weights
+*.pt
+*.pth
+*.ckpt
+
+# Logs
+logs/
+runs/
+
+# IDE
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
