@@ -78,3 +78,4 @@ ipykernel
 jupyter
 pytest
 ruff
+# Git version control practice
